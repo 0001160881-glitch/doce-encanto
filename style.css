@@ -1,0 +1,92 @@
+:root {
+    --primary: #ff8fa3;
+    --secondary: #593d3b;
+    --bg-light: #fff0f3;
+    --white: #ffffff;
+    --shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+
+body { background-color: var(--bg-light); color: var(--secondary); }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+
+header { background-color: var(--white); box-shadow: var(--shadow); position: sticky; top: 0; z-index: 100; padding: 1rem 0; }
+.header-content { display: flex; justify-content: space-between; align-items: center; padding: 0 20px; }
+.logo { font-size: 1.8rem; font-weight: bold; color: var(--primary); }
+
+#cart-btn { background: var(--primary); color: var(--white); border: none; padding: 10px 20px; border-radius: 25px; cursor: pointer; font-size: 1rem; transition: transform 0.2s; }
+#cart-btn:hover { transform: scale(1.05); }
+#cart-count { background: var(--secondary); font-size: 0.8rem; padding: 2px 6px; border-radius: 50%; margin-left: 5px; }
+
+.hero { background: linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.3)), url('https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=1000&q=80'); background-size: cover; background-position: center; height: 400px; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); }
+.hero h1 { font-size: 3rem; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.5); }
+.btn-hero { padding: 10px 30px; background-color: var(--primary); color: var(--white); text-decoration: none; border-radius: 5px; font-weight: bold; }
+
+#produtos h2 { text-align: center; margin: 40px 0; font-size: 2rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; }
+.card { background: var(--white); border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); transition: transform 0.3s; text-align: center; padding-bottom: 20px; }
+.card:hover { transform: translateY(-5px); }
+.card img { width: 100%; height: 200px; object-fit: cover; }
+.card h3 { margin: 15px 0 5px; }
+.card .price { color: var(--primary); font-weight: bold; font-size: 1.2rem; display: block; margin-bottom: 15px; }
+.btn-add { background-color: var(--secondary); color: var(--white); border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+.btn-add:hover { background-color: #3e2b29; }
+
+.modal { display: none; position: fixed; z-index: 200; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0,0,0,0.5); }
+.modal-content { background-color: var(--white); margin: 10% auto; padding: 20px; width: 90%; max-width: 500px; border-radius: 10px; position: relative; }
+
+/* --- BOTÃO FECHAR (O X DO MODAL) --- */
+.close-btn {
+    position: absolute;
+    right: 8px;
+    top: 8px;
+    
+    color: rgb(0, 0, 0);
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    font-size: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 2px 5px rgba(255, 255, 255, 0.2);
+    z-index: 10;
+}
+.close-btn:hover { background-color: #f3f3f3; }
+
+.cart-item { display: flex; justify-content: space-between; margin-bottom: 10px; border-bottom: 1px solid #eee; padding-bottom: 10px; align-items: center; }
+
+/* --- BOTÃO REMOVER ITEM (A LIXEIRA) --- */
+/* Agora é transparente e usa o ícone de lixo */
+.cart-item button {
+    background-color: transparent;
+    color: #999;
+    border: 1px solid #eee;
+    width: 30px;
+    height: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-left: 10px;
+    transition: 0.2s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-item button:hover {
+    background-color: #ffe0e3; /* Fundo rosa bem claro */
+    color: #ff4757; /* Lixeira fica vermelha */
+    border-color: #ff4757;
+}
+
+.cart-total { margin-top: 20px; text-align: right; font-size: 1.2rem; }
+.btn-checkout { width: 100%; padding: 15px; background-color: #2ecc71; color: white; border: none; margin-top: 15px; font-size: 1rem; cursor: pointer; border-radius: 5px; }
+
+.copy-box { display: flex; gap: 10px; margin-top: 15px; }
+.copy-box input { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 5px; background: #f9f9f9; color: #555; }
+.copy-box button { padding: 10px 15px; background: var(--secondary); color: white; border: none; border-radius: 5px; cursor: pointer; white-space: nowrap; }
+
+footer { text-align: center; padding: 20px; margin-top: 50px; background-color: var(--secondary); color: var(--white); }

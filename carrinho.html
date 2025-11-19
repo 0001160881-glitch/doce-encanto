@@ -1,0 +1,35 @@
+<div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            
+            <div id="cart-step-1">
+                <h3>Seu Carrinho</h3>
+                <div id="cart-items">
+                    <p class="empty-msg">Seu carrinho está vazio :(</p>
+                </div>
+                <div class="cart-total">
+                    <strong>Total: <span id="cart-total-price">R$ 0,00</span></strong>
+                </div>
+                <button id="checkout-btn" class="btn-checkout">Finalizar com Pix <i class="fa-brands fa-pix"></i></button>
+            </div>
+
+            <div id="pix-area" style="display: none; text-align: center;">
+                <h3>Pagamento via Pix</h3>
+                <p>Escaneie o QR Code ou copie o código abaixo:</p>
+                
+                <img id="qr-code-img" src="" alt="QR Code Pix" style="width: 200px; margin: 15px 0;">
+                
+                <p><strong>Valor: <span id="pix-total-value">R$ 0,00</span></strong></p>
+
+                <div class="copy-box">
+                    <input type="text" id="pix-code-text" value="" readonly>
+                    <button onclick="copyPix()">Copiar</button>
+                </div>
+
+                <button id="confirm-payment-btn" class="btn-checkout" style="background-color: #2ecc71; margin-top: 20px;">
+                    Confirmar Pagamento
+                </button>
+            </div>
+
+        </div>
+    </div>

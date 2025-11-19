@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doce Encanto - Confeitaria Artesanal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fa-solid fa-candy-cane"></i> Doce Encanto
+            </div>
+            <nav>
+                <button id="cart-btn">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span id="cart-count">0</span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Adoçando a sua vida</h1>
+            <p>Os melhores doces artesanais feitos com amor.</p>
+            <br><a href="#produtos" class="btn-hero">Ver Cardápio</a><br>
+        </div>
+    </section>
+
+    <section id="produtos" class="container">
+        <h2>Nossos Favoritos</h2>
+        <div id="menu-grid" class="grid">
+            </div>
+    </section>
+
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            
+            <div id="cart-step-1">
+                <h3>Seu Carrinho</h3>
+                <div id="cart-items">
+                    <p class="empty-msg">Seu carrinho está vazio :(</p><br>
+                </div>
+                <div class="cart-total">
+                    <strong>Total: <span id="cart-total-price">R$ 0,00</span></strong>
+                </div>
+                <button id="checkout-btn" class="btn-checkout">Finalizar com Pix <i class="fa-brands fa-pix"></i></button>
+            </div>
+
+            <div id="pix-area" style="display: none; text-align: center;">
+                <h3>Pagamento via Pix</h3>
+                <p>Escaneie o QR Code ou copie o código abaixo:</p>
+                
+                <img id="qr-code-img" src="" alt="QR Code Pix" style="width: 200px; margin: 15px 0;">
+                
+                <p><strong>Valor: <span id="pix-total-value">R$ 0,00</span></strong></p>
+
+                <div class="copy-box">
+                    <input type="text" id="pix-code-text" value="" readonly>
+                    <button onclick="copyPix()">Copiar</button>
+                </div>
+
+                <button id="confirm-payment-btn" class="btn-checkout" style="background-color: #2ecc71; margin-top: 20px;">
+                    Confirmar Pagamento
+                </button>
+            </div>
+
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Doce Encanto. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
